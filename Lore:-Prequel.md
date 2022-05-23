@@ -17,7 +17,7 @@
 - Sara was 15 when she died.
 - Sara loves nature and the color blue. Lmao.
 - I legit made it obvious where Sara went.
-
+**- The Prequel week will be added to Chapter 3 as a memory week called 'Memory: Sapphire Shadow' with Evanescent, Nevermore, and a bonus song called [REDACTED].**
 
 
 
