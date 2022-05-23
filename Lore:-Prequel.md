@@ -13,7 +13,6 @@ The story begins when Sara, one of the first Resistance agents, couldn't handle 
 **Characters**
 
 *Tartara*: Tartara is the Master of Imprisonment, and elegant. She loves nature and uses nature as accessories for herself. Though she looks evil, inside, she doesn't know why she is torturing poor lives inside the simulation. She doesn't know why she can't leave the set she is placed in, and every time she tries to fight the 'impostor' (among us) inside of her, it hurts a lot, so she has given in and let her soul be corrupted. Tartara is voiced by Yachi (Twitter: @FunkinYachi)
-
 *Sraa*: Sara is a random bitch
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
