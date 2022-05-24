@@ -9,7 +9,7 @@
   - The Land Between is a void, with bits of local code and images to suit her style. This place is also where Sara will be facing Tartara for the first time. 
 
 **Lore**
-- As Sara was ready to escape, she was stopped by an unknown force of code and faced Tartara, where she was killed and Tartara {REDACTED} with her soul.
+- On October 5th, 2020 (as of the loop), Sara, an agent of the Resistance, had enough of the loop and was planning to escape. Everyone else tried to help her, but they knew all ways how this could end. But alas, the Machine (v1) was built and it was built assisted by the Delusion Factory in the Inkopolis trapped in the loop. It was supposed to calibrate and manipulate the Bridge to send her to her hometown and temporarily corrupt the inside of the loop. However, she underestimated the loop's control, and while on her way to what she thinks is home, she encountered the First of the Chronos Order Harbingers, Tartara in The World Between. Tartara kept her elegance and rap battled Sara. Once Tartara was beat-twice, she got furious and [REDACTED]. Nobody saw Sara since. lol.
 
 **Other**
 - Tartara loves nature and the color blue. Lmao.
