@@ -1,2 +1,2 @@
-e 
-adding things l8r
+- October 20th, 2020
+  - We don't know how long it was since Sara disappeared, but we all experienced the aftershock. After we all recovered, we saw an area of corruption across the Bridge and it will hurt anyone who enters the area. We've recently met [REDACTED] and they were able to explore the area of corruption with no pain. After he came back with the results, we knew we had to do more than just build a fancy machine to get out. We would have to break the game's limits. 
